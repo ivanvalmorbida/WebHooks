@@ -188,6 +188,7 @@
     <Compile Include="Controllers\ChavesNaMaoController.vb" />
     <Compile Include="Controllers\ClickSignController.vb" />
     <Compile Include="Controllers\forcredController.vb" />
+    <Compile Include="Controllers\VivaRealController.vb" />
     <Compile Include="Controllers\ZapLeadController.vb" />
     <Compile Include="Global.asax.vb">
       <DependentUpon>Global.asax</DependentUpon>
@@ -307,6 +308,7 @@
     <Folder Include="Views\ChavesNaMao\" />
     <Folder Include="Views\ClickSign\" />
     <Folder Include="Views\forcred\" />
+    <Folder Include="Views\VivaReal\" />
     <Folder Include="Views\ZapLead\" />
   </ItemGroup>
   <PropertyGroup>
